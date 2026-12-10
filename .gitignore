@@ -1,0 +1,12 @@
+venv
+.vscode
+test.bat
+*.log
+*.pyc
+__pycache__/
+*.html
+*.zip
+*.xlsx
+reportsBackup/
+server_properties.json
+.github/modernize/

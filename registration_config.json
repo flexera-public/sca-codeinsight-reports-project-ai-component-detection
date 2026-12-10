@@ -1,0 +1,46 @@
+{
+    "reportName" : "SBOM AI Component Detection Report",
+    "enableProjectPickerValue" : "false",
+    "reportOptions" : {
+        "option1" :
+        {
+            "name" : "includeChildProjects",
+            "label" : "Include child project data? (True/False)",
+            "description" : "Should the report include data from child projects? <b>(True/False)</b>",
+            "type" : "string",
+            "defaultValue" : "True",
+            "required" : "true",
+            "order" : "1"
+        },
+        "option2" :
+        {
+            "name" : "includeVulnerabilities",
+            "label" : "Include vulnerability presence? (True/False)",
+            "description" : "Should the report include the presence of vulnerabilities in a component? <b>(True/False)</b>",
+            "type" : "string",
+            "defaultValue" : "False",
+            "required" : "true",
+            "order" : "2"
+        },
+        "option3" :
+        {
+            "name" : "showAIComponentsOnly",
+            "label" : "Show AI components only? (True/False)",
+            "description" : "Should the HTML report initially show only AI components? The filter can be toggled in the report. <b>(True/False)</b>",
+            "type" : "string",
+            "defaultValue" : "True",
+            "required" : "true",
+            "order" : "3"
+        },
+        "option4" :
+        {
+            "name" : "footerText",
+            "label" : "Footer Text",
+            "description" : "Custom text to display in the footer of the report",
+            "type" : "string",
+            "defaultValue" : "",
+            "required" : "false",
+            "order" : "4"
+        }
+    }
+}
